@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:tools="http://schemas.android.com/tools">
+
+<uses-permission android:name="android.permission.INTERNET"/>
+
+<application
+    android:allowBackup="true"
+    android:icon="@mipmap/ic_launcher_round"
+    android:theme="@style/Theme.AssignmentManagementApp"
+    android:usesCleartextTraffic="true"
+    android:label="@string/app_name"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:supportsRtl="true"
+    tools:ignore="DataExtractionRules"
+    >
+
+    <activity
+        android:name="com.example.assignmentapp.MainActivity"
+        android:exported="true"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.AssignmentManagementApp"
+        tools:ignore="RedundantLabel">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+    <activity android:name="com.example.assignmentapp.LoginActivity" android:exported="true"/>
+    <activity android:name="com.example.assignmentapp.ProfessorDashboard" android:exported="true"/>
+    <activity android:name="com.example.assignmentapp.StudentDashboard" android:exported="true"/>
+    <activity android:name="com.example.assignmentapp.PostAssignmentActivity" android:exported="true"/>
+    <activity android:name="com.example.assignmentapp.ViewAssignmentActivity" android:exported="true"/>
+    <activity android:name="com.example.assignmentapp.TakeAssignmentActivity" android:exported="true"/>
+    <activity android:name="com.example.assignmentapp.ResultActivity" android:exported="true"/>
+
+</application>
+</manifest>
+
